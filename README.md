@@ -28,7 +28,7 @@ AI-Driven Development — installed and tested inside Claude Code.
 Not a finished product. A deliberate experiment.
 ```
 
-Before building my own agent systems from scratch, I wanted to understand what structured AI development frameworks already exist and how they work under the hood. BMAD was the most mature option in the Claude Code ecosystem.
+Before building my own AI agent systems from scratch, I wanted to understand what structured AI development frameworks already exist and how they work under the hood. BMAD was the most mature option in the Claude Code ecosystem.
 
 <br/>
 
